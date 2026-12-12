@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Test metadata and checker exit codes
+        run: python3 -m unittest discover -s tests -v
       - name: Write two SKU fixtures
         run: |
           printf '%s\n' 'Handle,Variant SKU' 'mug,001' 'plate,002' > clean.csv

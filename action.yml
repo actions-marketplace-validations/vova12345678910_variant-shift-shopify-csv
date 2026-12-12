@@ -1,12 +1,12 @@
 name: Variant Shift Shopify SKU Check
-description: Detect repeated nonempty SKU values in one Shopify product CSV before import.
+description: "Detect repeated nonempty SKU values in one Shopify product CSV before import."
 author: Variant Shift
 branding:
   icon: layers
   color: green
 inputs:
   candidate:
-    description: Path to the product CSV in your checkout
+    description: "Path to the product CSV in your checkout"
     required: true
 runs:
   using: composite
