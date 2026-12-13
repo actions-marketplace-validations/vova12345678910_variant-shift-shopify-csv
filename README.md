@@ -1,11 +1,16 @@
 # Variant Shift Shopify SKU Check
 
+<!-- studio-checkout -->
+[![Buy Studio Edition ($49) — Instant Download](https://img.shields.io/badge/Buy%20Studio%20Edition%20%C2%B7%20%2449-Instant%20Download-086149?style=for-the-badge)](https://app.lava.top/products/adc61fed-a162-4a59-b43f-2902aa189191)
+
+**Variant Shift Agency** · Before you overwrite products, compare two CSVs for missing variants and changed options. [Try the free browser checker](https://developer-release-checks.peakedart9.chatgpt.site/variant-shift/)
+<!-- /studio-checkout -->
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-12654c.svg)](https://github.com/vova12345678910/variant-shift-shopify-csv/blob/main/LICENSE)
 Free checker and CLI under MIT. Paid downloads are licensed separately.
 
 Find repeated Shopify SKUs without losing leading zeros. The free Action reports exact CSV record numbers in one export.
 
-**[Try the browser demo](https://developer-release-checks.peakedart9.chatgpt.site/variant-shift/) · [Buy Variant Shift Agency for $49 once](https://app.lava.top/products/adc61fed-a162-4a59-b43f-2902aa189191)**
 
 **Paid edition** — Compare snapshots for missing variants, changed options and cleared fields. Export HTML and JSON.
 
