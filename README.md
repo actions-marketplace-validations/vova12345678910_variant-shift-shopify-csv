@@ -1,6 +1,6 @@
 # Variant Shift Shopify SKU Check
 
-[![Featured in awesome-shopify](https://img.shields.io/badge/Featured_in-awesome--shopify-17654b)](https://github.com/awelist/awesome-shopify) <!-- accepted-list:awelist/awesome-shopify -->
+[![Featured in Awesome Shopify](https://img.shields.io/badge/Featured_in-Awesome_Shopify-17654b)](https://github.com/awelist/awesome-shopify) <!-- accepted-list:awelist/awesome-shopify -->
 
 <!-- studio-checkout -->
 [![Buy Studio Edition ($49) — Instant Download](https://img.shields.io/badge/Buy%20Studio%20Edition%20%C2%B7%20%2449-Instant%20Download-086149?style=for-the-badge)](https://app.lava.top/products/adc61fed-a162-4a59-b43f-2902aa189191)
