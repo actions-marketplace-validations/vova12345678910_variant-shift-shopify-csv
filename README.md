@@ -55,5 +55,5 @@ Exit 0 means the check passed. Exit 1 flags a finding. Exit 2 indicates an input
 Compare before and after snapshots for removed variants, changed options and cleared fields. Share an offline HTML or JSON review. [View a sample report](https://developer-release-checks.peakedart9.chatgpt.site/samples/variant-example.html).
 
 <!-- studio-checkout -->
-[**Variant Shift Studio · $19 one-time download**](https://app.lava.top/products/adc61fed-a162-4a59-b43f-2902aa189191)
+[**Variant Shift Studio · $19 one-time download · USDT BEP20**](https://developer-qa-checkout-counts.peakedart9.chatgpt.site/buy/variant-shift)
 <!-- /studio-checkout -->
