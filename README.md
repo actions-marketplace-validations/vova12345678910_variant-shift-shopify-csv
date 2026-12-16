@@ -1,9 +1,11 @@
 # Variant Shift Shopify SKU Check
 
-<!-- studio-checkout -->
-[![Buy Studio Edition ($49) — Instant Download](https://img.shields.io/badge/Buy%20Studio%20Edition%20%C2%B7%20%2449-Instant%20Download-086149?style=for-the-badge)](https://app.lava.top/products/adc61fed-a162-4a59-b43f-2902aa189191)
+[![Featured in Awesome Shopify](https://img.shields.io/badge/Featured_in-Awesome_Shopify-17654b)](https://github.com/awelist/awesome-shopify) <!-- accepted-list:awelist/awesome-shopify -->
 
-**Variant Shift Agency** · Before you overwrite products, compare two CSVs for missing variants and changed options. [Try the free browser checker](https://developer-release-checks.peakedart9.chatgpt.site/variant-shift/)
+<!-- studio-checkout -->
+[![$19 Instant Unlock · Studio Edition](https://img.shields.io/badge/Studio%20Edition-%2419%20Instant%20Unlock-086149?style=for-the-badge)](https://app.lava.top/products/adc61fed-a162-4a59-b43f-2902aa189191)
+
+**Variant Shift Studio** · Before you overwrite products, compare two CSVs for missing variants and changed options. [Try the free browser checker](https://developer-release-checks.peakedart9.chatgpt.site/variant-shift/)
 <!-- /studio-checkout -->
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-12654c.svg)](https://github.com/vova12345678910/variant-shift-shopify-csv/blob/main/LICENSE)
@@ -87,8 +89,8 @@ Save it as `products.csv` and run `python3 check.py products.csv`. The checker r
 
 **Included sample guarantee.** The paid example compares three before and two after variants. It reports the option change from Ocean to Deep Ocean for SKU 001, the missing Green variant, and the cleared vendor and barcode. Baseline against itself produces zero findings.
 
-Variant Shift ($49 one-time agency license) compares two snapshots and exports an offline HTML review and JSON findings. It flags matching-handle overwrite risks, missing variants, ambiguous option/SKU matches and option changes. The buyer supplies two CSV files and chooses a new output directory.
+Variant Shift ($19 one-time agency license) compares two snapshots and exports an offline HTML review and JSON findings. It flags matching-handle overwrite risks, missing variants, ambiguous option/SKU matches and option changes. The buyer supplies two CSV files and chooses a new output directory.
 
-[Buy Variant Shift Agency · $49 one-time license](https://app.lava.top/products/adc61fed-a162-4a59-b43f-2902aa189191)
+[Variant Shift Studio · $19 Instant Unlock](https://app.lava.top/products/adc61fed-a162-4a59-b43f-2902aa189191)
 
 Read Shopify’s guidance on matching-handle overwrite, omitted columns and option value changes. [Shopify product imports](https://help.shopify.com/en/manual/products/import-export/import-products)
